@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Ledger",
+    "slug": "ledger-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/icon.png",
+        "backgroundImage": "./assets/icon.png",
+        "monochromeImage": "./assets/icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.bhavin.ledger"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      "@react-native-google-signin/google-signin",
+      "expo-status-bar"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c78bd7d8-cae4-4e17-a8d8-437a99c309d0"
+      }
+    },
+    "owner": "thebhavinjoshi"
+  }
+}
